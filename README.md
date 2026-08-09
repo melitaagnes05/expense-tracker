@@ -73,6 +73,13 @@ expense-tracker/
 ├── sql/
 │   └── schema.sql
 │
+├── screenshots/
+│   ├── login.png
+│   ├── dashboard.png
+│   ├── expenses.png
+│   ├── budgets.png
+│   └── reports.png
+│
 ├── .env.example
 ├── .gitignore
 ├── LICENSE
@@ -159,13 +166,7 @@ Create the database:
 CREATE DATABASE expense_tracker;
 ```
 
-Then use the schema file:
-
-```sql
-USE expense_tracker;
-```
-
-You can execute:
+Then execute the schema from:
 
 ```text
 sql/schema.sql
@@ -240,7 +241,7 @@ After logging in, the dashboard provides access to:
 
 ## Reports
 
-The application provides three main reports:
+The application provides three main reports.
 
 ### Financial Summary
 
@@ -264,7 +265,7 @@ Displays:
 
 ## Security
 
-The project includes basic security practices:
+The project includes:
 
 - Password hashing using bcrypt
 - Database credentials stored using environment variables
@@ -272,7 +273,7 @@ The project includes basic security practices:
 - Parameterized SQL queries
 - Input validation
 - Database transaction rollback
-- Proper database connection cleanup
+- Database connection cleanup
 
 ## Error Handling
 
@@ -294,17 +295,17 @@ The application handles common errors using:
 
 ![Dashboard](screenshots/dashboard.png)
 
-### Student Management
+### Expense Management
 
-![Student Management](screenshots/students.png)
+![Expense Management](screenshots/expenses.png)
 
-### Marks Management
+### Budget Management
 
-![Marks Management](screenshots/marks.png)
+![Budget Management](screenshots/budgets.png)
 
-### Reports
+### Financial Reports
 
-![Reports](screenshots/reports.png)
+![Financial Reports](screenshots/reports.png)
 
 ## Future Improvements
 
